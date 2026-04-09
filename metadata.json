@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow AI",
+  "description": "An AI-powered project management app that automatically generates tasks and tracks dependencies.",
+  "requestFramePermissions": []
+}
